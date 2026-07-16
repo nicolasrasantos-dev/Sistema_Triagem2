@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./img/saude.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <script src="./bundle.js"defer></script>
+    <title>Sistema de Triagem Médica</title>
+</head>
+<body>
+    <h1>Sistema de Triagem Médica</h1>
+    <br>
+
+    <label for="nome">Nome do Paciente</label><br>
+    <input type="text" id="nome" placeholder="nome"><br><br>
+
+    <label for="peso">Peso do Paciente</label><br>
+    <input type="text" id="peso" placeholder="peso"><br><br>
+
+    <label for="altura">Altura do Paciente</label><br>
+    <input type="text" id="altura" placeholder="altura"><br><br>
+
+    <label for="circCintura">Circunferencia da Cintura</label><br>
+    <input type="text" id="circCintura" placeholder="circCintura"><br><br>
+
+    <label for="circQuadril">Circunferencia do Quadril</label><br>
+    <input type="text" id="circQuadril" placeholder="circQuadril"><br><br>
+
+    <select id="genero">
+        <option value="M" selected>Masculino</option>
+        <option value="F">Feminino</option>
+    </select>
+    
+    <br><br>
+
+    <button id="progPrincipal">Verificar</button>
+
+    <br><br>
+
+    <div id="resposta"></div>
+
+</body>
+</html>
